@@ -5,6 +5,29 @@ git remote add origin <URL>                 # 원격 저장소 연결
 git clone <URL>                             # 리포지토리 복제
 ````
 
+## 수정한 사항 올리고 싶을 때 (커밋까지)
+```bash
+git status                                  # 변경 상태 확인
+git add .                                   # 변경 파일 스테이징
+git commit -m "메시지. 무엇을 수행했는지 짧게 기록" 
+```
+
+### 커밋한 이후 푸쉬방법
+- 1번: 일반적 방법
+```bash
+git push origin feature/epc-gemini              # 매번 이 코드를 치면됨
+```
+
+- 2번: 미리 설정방법
+```bash
+git push -u origin feature/epc-gemini              # 첫 푸쉬
+git push                                           # 두번째 푸쉬부터는 자동임
+```
+
+
+
+
+
 ## 상태 확인 & 파일 관리
 
 ```bash
