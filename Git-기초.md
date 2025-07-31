@@ -1,5 +1,3 @@
-# git 기초
-
 ## Git이란?
 - **분산 버전 관리 시스템(Distributed VCS)**
   - 로컬 저장소(Local Repository)에 모든 이력을 저장  
